@@ -1,0 +1,12 @@
+# A Service gives the 3 pods one stable address and load-balances between them.
+apiVersion: v1
+kind: Service
+metadata:
+  name: hello-web
+spec:
+  selector:
+    app: hello-web
+  ports:
+    - port: 80
+      targetPort: 80
+  type: ClusterIP
