@@ -24,9 +24,9 @@ kubectl delete pod <one-pod-name>
 
 ## 🎥 Watch
 
-- TikTok: _link coming soon_
-- Instagram: _link coming soon_
-- YouTube: _link coming soon_
+- TikTok: [@lovethoballe](https://www.tiktok.com/@lovethoballe)
+- Instagram: [@lovethoballe](https://www.instagram.com/lovethoballe/)
+- YouTube: [@lovethoballe-sre](https://www.youtube.com/@lovethoballe-sre)
 
 ## ➡️ Next
 
