@@ -18,6 +18,10 @@ IAM is a hotel key card system. Your identity is who you are; your policy decide
 
 See [`examples/read-only-bucket-policy.json`](examples/read-only-bucket-policy.json).
 
+## 🚀 Go Deeper
+
+Want to work in identity? The full **Active Directory & Microsoft Entra ID** roadmap, with work projects and real tickets, is in [**iam-simplified**](https://github.com/lovethoballe/iam-simplified).
+
 ## 🎥 Watch
 
 - TikTok: [@lovethoballe](https://www.tiktok.com/@lovethoballe)
