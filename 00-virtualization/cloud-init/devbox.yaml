@@ -1,0 +1,23 @@
+#cloud-config
+# Runs once, on the VM's first boot.
+# Use it with: multipass launch 24.04 --name devbox2 --cloud-init cloud-init/devbox.yaml
+
+package_update: true
+package_upgrade: false
+
+packages:
+  - git
+  - curl
+  - htop
+  - tree
+  - vim
+  - net-tools
+
+write_files:
+  - path: /etc/motd
+    content: |
+      Welcome to your DevOps Simplified lab VM 🚀
+      Break things here. That's what it's for.
+
+runcmd:
+  - echo "devbox ready at $(date)" >> /var/log/devbox-setup.log

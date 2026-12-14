@@ -16,6 +16,8 @@ Linux is the operating system that runs most servers in the world. If the cloud 
 
 **Goal:** Create a user, give them a folder only they can write to, and find which process is using the most memory.
 
+> Run this inside your Multipass VM from [module 00](../00-virtualization/) (`multipass shell devbox`), not on your own computer.
+
 ```bash
 sudo useradd -m learner
 sudo mkdir -p /data/learner && sudo chown learner:learner /data/learner

@@ -12,6 +12,7 @@ Go through the modules **in order** — each one builds on the last.
 
 | # | Module | In one line |
 |---|---|---|
+| 0 | [Virtualization (with Multipass)](00-virtualization/) | Virtualization turns one computer into many: your safe lab for everything that follows. |
 | 1 | [Linux](01-linux/) | Linux is the operating system that runs most servers in the world. |
 | 2 | [Networking](02-networking/) | Networking is the postal system of computers. |
 | 3 | [Cloud Fundamentals](03-cloud-fundamentals/) | The cloud is renting someone else's computers by the minute instead of buying your own. |
@@ -37,10 +38,10 @@ Every folder has the same structure:
 ## 🗺️ The Roadmap
 
 ```
-Linux → Networking → Cloud → IAM → Containers/Kubernetes → CI/CD → IaC → SRE → DevSecOps
+Virtualization → Linux → Networking → Cloud → IAM → Containers/Kubernetes → CI/CD → IaC → SRE → DevSecOps
 ```
 
-Why this order? You can't secure (DevSecOps) or keep reliable (SRE) what you can't build (CI/CD, IaC), and you can't build on a system (cloud) you don't understand (Linux, networking).
+Why this order? Virtualization comes first because it gives you a free, safe machine to practise everything else on. After that: you can't secure (DevSecOps) or keep reliable (SRE) what you can't build (CI/CD, IaC), and you can't build on a system (cloud) you don't understand (Linux, networking).
 
 ## 💬 Community
 
